@@ -1,6 +1,6 @@
 **Trellis Terms of Use**
 
-Last Updated: 2023-08-10
+Last Updated: 2024-1-25
 
 Welcome to Trellis! These Terms of Use outline the terms and conditions governing your use of the Trellis app ("App"). By accessing and using the App, you agree to abide by these terms. Please read them carefully.
 
@@ -44,8 +44,8 @@ Welcome to Trellis! These Terms of Use outline the terms and conditions governin
 
 **10. Contact Us**
 
-If you have any questions, concerns, or feedback regarding these Terms of Use, please contact us at [contact@trellisfinanceapp.com](mailto:contact@trellisfinanceapp.com).
+If you have any questions, concerns, or feedback regarding these Terms of Use, please contact us at [Feedback](https://github.com/fuermosi777/trellis-feedback).
 
 By using Trellis, you acknowledge and agree to the terms and conditions outlined in these Terms of Use. Your use of the App is subject to these terms, and we appreciate your adherence to them.
 
-© 2023 Hao Liu, creator of the Trellis app. All rights reserved.
+© 2024 Hao Liu, creator of the Trellis app. All rights reserved.
