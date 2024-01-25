@@ -1,38 +1,32 @@
-Last Updated: 2023-08-10
+**Effective Date:** 2024-1-25
 
-Trellis is committed to ensuring the privacy and security of your personal information. This Privacy Policy outlines how we collect, use, and protect your data when you use the Trellis app ("App"). By using the App, you agree to the terms outlined in this Privacy Policy.
+Welcome to Trellis, an iOS application developed to assist users in tracking their finances. This Privacy Policy outlines how we collect, use, and protect your information when you use our app. By using Trellis, you consent to the data practices described in this policy.
 
-1. Information We Collect
+## Information Collection and Use
 
-Anonymous App Usage Data: We collect anonymous usage data to help us improve the App's performance and user experience. This data does not identify you personally and includes information about how you interact with the App.
-2. Data Storage and Security
+Trellis is designed to allow users to manually enter transactions and view analysis charts. In order to offer a seamless experience across multiple devices, we require users to sign up for an account.
 
-Apple CloudKit: Your transaction records and other relevant data are stored securely on Apple CloudKit. We do not have access to your sensitive financial information, such as bank account details or credit card numbers. Your data is protected by Apple's security measures.
+### What We Collect
 
-Encryption: All data stored on Apple CloudKit is encrypted to ensure the highest level of security. Your personal and financial information remains confidential and inaccessible to unauthorized parties.
+- **Email Address**: We collect your email address during the account creation process. This is the only piece of personal information we collect and it is solely used for account authentication purposes.
 
-3. Use of Information
+### How We Use Your Information
 
-Improvement of Services: Anonymous app usage data helps us identify areas for improvement and enhance the App's functionality and user experience.
+- **User Authentication**: Your email address is used to sign you into your account and authenticate your access across multiple devices.
+- **Data Synchronization**: To ensure your financial data is consistent and accessible across all your devices, we use your account details for synchronization purposes.
 
-Analytics and Reports: We use aggregated and anonymized data to generate analytics reports for the purpose of helping you understand your financial habits and goals better.
+## Data Storage and Security
 
-4. Data Sharing
+We are committed to ensuring the security of your personal information. We store your data in a secure database and implement a variety of security measures to maintain the safety of your personal information.
 
-Third Parties: We do not share your personal or financial data with any third parties. Your information remains within the secure environment of Apple CloudKit and is used solely for the purposes outlined in this Privacy Policy.
-5. User Tracking
+## Data Sharing
 
-Non-Tracking: Trellis does not track your personal activities, online behavior, or location. Your privacy is of utmost importance to us, and we are committed to maintaining a non-invasive experience.
-6. Children's Privacy
+We do not share, sell, rent, or trade your personal information with third parties for their commercial purposes.
 
-Age Limitation: Trellis is not intended for use by individuals under the age of 13. We do not knowingly collect personal information from children under 13.
-7. Changes to Privacy Policy
+## Changes to This Privacy Policy
 
-Updates: This Privacy Policy may be updated from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. The updated Privacy Policy will be made available within the App.
-8. Contact Us
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.
 
-If you have any questions, concerns, or requests related to your privacy or this Privacy Policy, please contact us in the app review.
+## Contact Us
 
-By using Trellis, you acknowledge and agree to the terms and practices outlined in this Privacy Policy. Your financial data security and privacy are of utmost importance to us, and we are committed to providing a safe and valuable experience.
-
-© 2023 Hao Liu, creator of the Trellis app. All rights reserved.
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at [Feedback](https://github.com/fuermosi777/trellis-feedback).
