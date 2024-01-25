@@ -12,7 +12,7 @@ Welcome to Trellis! These Terms of Use outline the terms and conditions governin
 
 **2. Privacy**
 
-- Your use of the App is also governed by our Privacy Policy, which can be found [here](link_to_privacy_policy). By using the App, you consent to the practices outlined in the Privacy Policy.
+- Your use of the App is also governed by our Privacy Policy, which can be found [here](https://github.com/fuermosi777/trellis-doc/wiki/Privacy-Policy). By using the App, you consent to the practices outlined in the Privacy Policy.
 
 **3. Intellectual Property**
 
