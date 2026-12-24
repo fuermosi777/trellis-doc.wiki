@@ -1,32 +1,42 @@
-**Effective Date:** 2024-1-25
+**Effective Date:** December 23, 2026
 
-Welcome to Trellis, an iOS application developed to assist users in tracking their finances. This Privacy Policy outlines how we collect, use, and protect your information when you use our app. By using Trellis, you consent to the data practices described in this policy.
+This policy covers Trellis for iPhone, iPad and Mac.
 
-## Information Collection and Use
+## Your financial data
 
-Trellis is designed to allow users to manually enter transactions and view analysis charts. In order to offer a seamless experience across multiple devices, we require users to sign up for an account.
+You enter your own data. Trellis never connects to your bank and has no account to sign up for.
 
-### What We Collect
+Your accounts, transactions, notes and any locations you choose to save with them are stored on your device and in your own iCloud, provided by Apple. We cannot see them. If you share a ledger, the people you invite can see it.
 
-- **Email Address**: We collect your email address during the account creation process. This is the only piece of personal information we collect and it is solely used for account authentication purposes.
+## Usage data we collect
 
-### How We Use Your Information
+To understand which features are used and to fix problems, Trellis sends limited usage data to our analytics provider, [PostHog](https://posthog.com/privacy), which stores it in the United States:
 
-- **User Authentication**: Your email address is used to sign you into your account and authenticate your access across multiple devices.
-- **Data Synchronization**: To ensure your financial data is consistent and accessible across all your devices, we use your account details for synchronization purposes.
+- **Actions in the app**, such as opening a screen or adding a transaction, and the type of transaction or account involved
+- **App and device details**, such as app version, device model, system version and language
+- **An anonymous identifier.** If you use iCloud, this is a scrambled (hashed) form of an ID that Apple gives our app, so that your iPhone and Mac count as one person. It does not reveal your name, email or Apple Account.
+- **Approximate location**, such as city, estimated from your IP address
+- **Purchases**, meaning whether you have Trellis Plus and the result of a purchase
 
-## Data Storage and Security
+We never include amounts, balances, account names, merchants, notes or securities you hold.
 
-We are committed to ensuring the security of your personal information. We store your data in a secure database and implement a variety of security measures to maintain the safety of your personal information.
+Versions before iOS 3.10 used Mixpanel for the same purpose.
 
-## Data Sharing
+We do not sell your data, show ads, or track you across other apps and websites.
 
-We do not share, sell, rent, or trade your personal information with third parties for their commercial purposes.
+## Other services
 
-## Changes to This Privacy Policy
+- **Prices, exchange rates and card images.** Trellis downloads these from Yahoo Finance and public file hosts. Those services receive your IP address, and Yahoo Finance receives the symbols being looked up.
+- **AI assistants (Mac, optional).** If you turn on the MCP server and connect an assistant, it can read your ledger, and its provider's privacy policy applies to what it reads. This is off by default.
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.
+## Your choices
 
-## Contact Us
+You can delete your financial data in the app or in your iCloud settings. To ask about usage data or request its deletion, contact us.
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at [Feedback](https://github.com/fuermosi777/trellis-feedback).
+## Changes
+
+We will post any changes to this policy on this page.
+
+## Contact
+
+[Send us a message](https://github.com/fuermosi777/trellis-feedback/issues). This page is public, so please do not include personal or financial details.
