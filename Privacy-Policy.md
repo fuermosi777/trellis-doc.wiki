@@ -14,7 +14,7 @@ To understand which features are used and to fix problems, Trellis sends limited
 
 - **Actions in the app**, such as opening a screen or adding a transaction, and the type of transaction or account involved
 - **App and device details**, such as app version, device model, system version and language
-- **An anonymous identifier.** If you use iCloud, this is a scrambled (hashed) form of an ID that Apple gives our app, so that your iPhone and Mac count as one person. It does not reveal your name, email or Apple Account.
+- **An identifier.** If you use iCloud, this is a scrambled (hashed) form of an ID that Apple gives our app, so that your iPhone and Mac count as one person. It does not reveal your name, email or Apple Account.
 - **Approximate location**, such as city, estimated from your IP address
 - **Purchases**, meaning whether you have Trellis Plus and the result of a purchase
 
